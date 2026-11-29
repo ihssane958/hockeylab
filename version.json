@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1 BETA",
-  "notes": "Correction de la verification des mises a jour.",
+  "versionCode": 14,
+  "versionName": "1.10 BETA",
+  "notes": "Test de la MAJ auto V1.",
   "url": "https://raw.githubusercontent.com/ihssane958/hockeylab/main/app-release.apk",
   "sha256": "240c22b118b1665dab60dea73a582c9b117d1163df9b1aa54292375581089e06"
 }
