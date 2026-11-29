@@ -2,7 +2,7 @@
   "versionCode": 16,
   "versionName": "1.01 BETA",
   "notes": "- Invisibilité du chiffre code version
-            - Amélioration des notifications.",
+  - Amélioration des notifications.",
   "url": "https://raw.githubusercontent.com/ihssane958/hockeylab/main/app-release.apk",
   "sha256": "d3f3e63f9a376ec0f4b06def08fc038990c98a2779452226bd6ed46363965712"
 }
