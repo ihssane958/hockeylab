@@ -1,7 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.11 BETA",
-  "notes": "Test de la MAJ auto V2.",
+  "versionCode": 16,
+  "versionName": "1.01 BETA",
+  "notes": "- Invisibilité du chiffre code version
+            - Amélioration des notifications.",
   "url": "https://raw.githubusercontent.com/ihssane958/hockeylab/main/app-release.apk",
-  "sha256": "3ce9efed83d1e3b59b6bb9014accf6195cb2bd1c5b9fad966be2488a5f0e6a42"
+  "sha256": "d3f3e63f9a376ec0f4b06def08fc038990c98a2779452226bd6ed46363965712"
 }
